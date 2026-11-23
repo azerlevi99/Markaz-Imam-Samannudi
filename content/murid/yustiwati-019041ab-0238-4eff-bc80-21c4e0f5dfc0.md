@@ -99,5 +99,12 @@ laporan:
   rincian_laporan: "QS. Al-Baqarah ayat 216-230"
   nilai: "B"
   catatan_laporan: "-"
+
+- majlis: 14
+  tanggal: "19/11/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Al-Baqarah ayat 231-245"
+  nilai: "B"
+  catatan_laporan: "(1) 'ain kurang jelas pada (على الموسع)."
 ---
 

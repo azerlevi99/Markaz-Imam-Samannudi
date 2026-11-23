@@ -176,5 +176,12 @@ laporan:
   rincian_laporan: "QS. Yusuf ayat 4-30"
   nilai: "B"
   catatan_laporan: "(1) Tha sukun tetap tebal."
+
+- majlis: 25
+  tanggal: "19/11/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Yusuf ayat"
+  nilai: "B"
+  catatan_laporan: "(1) Takrir dan bayniyyah ra (أأرباب). (2) Hams ta dan kaf (فتأكل). (3) Idgham kamil pada (فما حصدتم)."
 ---
 

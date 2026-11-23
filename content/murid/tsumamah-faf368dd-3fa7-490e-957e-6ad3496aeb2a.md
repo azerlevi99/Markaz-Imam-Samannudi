@@ -401,5 +401,19 @@ laporan:
   nilai: "B"
   catatan_laporan: "-"
 
+- majlis: 57
+  tanggal: "19/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Baqarah ayat 187-224 | Dari (وينبغي الحضور) sampai (العمل لأجل الناس) & Dari (والصلاة على النبي) sampai (اللهم صل على محمد)"
+  nilai: "C"
+  catatan_laporan: "-"
+
+- majlis: 58
+  tanggal: "23/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Baqarah ayat 225-252 | Dari (ويبطل الصلاة الكلام) sampai (وناسيا إن كثر) & Dari (وبنبغي أن يأتي بالسنن) sampai (بقدر الحضور)"
+  nilai: "D"
+  catatan_laporan: "-"
+
 ---
 
