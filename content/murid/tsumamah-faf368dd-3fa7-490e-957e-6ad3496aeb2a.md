@@ -415,5 +415,26 @@ laporan:
   nilai: "D"
   catatan_laporan: "-"
 
+- majlis: 59
+  tanggal: "24/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Adz-Dzariyat ayat 31 - An-Najm ayat 62 | Dari (ويبطلها العمل الكثير) sampai (من غير حمل) & dari (ويحرم الرياء) sampai (لأجل الناس)"
+  nilai: "B"
+  catatan_laporan: "(1) Itmam kasrah (لواقع). (2) Ghunnah kurang (من نطفة)."
+
+- majlis: 60
+  tanggal: "25/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Qamar ayat 1 - Al-Waqi’ah ayat 50 | Dari (ويبطلها سبق الإمام) sampai (وخنثى) & Dari (ويبطل الصلاة الكلام) sampai (وناسيا إن كثر)"
+  nilai: "B"
+  catatan_laporan: "(1) Nun jangan ditasydidkan (فانٍ) (2) Qalqalah tidak berlebihan (مسكوب). "
+
+- majlis: 61
+  tanggal: "26/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Waqi'ah ayat 51 - Al-Hadid ayat 29 | Dari (والجمعة فرض) sampai (والمطر) & dari (ويبطلها العمل الكثير) sampai (والشرب)"
+  nilai: "B"
+  catatan_laporan: "(1) Kasrah qaf kurang sempurna (بمواقِعِ). (2) Itmam waw, terutama jika sebelumnya mim (مافتكم ولا)."
+
 ---
 
