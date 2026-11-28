@@ -23,4 +23,11 @@ laporan:
   nilai: "B"
   catatan_laporan: "(1) Ghunnah kurang pada mim bertasydid (فأما). (2) Lafal jalalah yg tebal tdk terlalu tebal. (3) Bayniyyah mim (فأحياكم). "
 
+- majlis: 3
+  tanggal: "26/11/2026 (30m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Al-Baqarah ayat 53-82"
+  nilai: "B"
+  catatan_laporan: "(1) Bayniyyah lam (العجل). (2) Tafkhim ra (خير). (3) Hamzah jangan ditashil (فأنزل)."
+
 ---

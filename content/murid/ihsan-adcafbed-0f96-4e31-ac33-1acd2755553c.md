@@ -180,7 +180,7 @@ laporan:
 - majlis: 25
   tanggal: "19/11/2026 (15m)"
   jenis_laporan: "Tahfiz - Ziyadah"
-  rincian_laporan: "QS. Yusuf ayat"
+  rincian_laporan: "QS. Yusuf ayat 31-52"
   nilai: "B"
   catatan_laporan: "(1) Takrir dan bayniyyah ra (أأرباب). (2) Hams ta dan kaf (فتأكل). (3) Idgham kamil pada (فما حصدتم)."
 ---

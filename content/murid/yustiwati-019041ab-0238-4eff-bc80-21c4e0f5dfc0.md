@@ -106,5 +106,12 @@ laporan:
   rincian_laporan: "QS. Al-Baqarah ayat 231-245"
   nilai: "B"
   catatan_laporan: "(1) 'ain kurang jelas pada (على الموسع)."
+
+- majlis: 15
+  tanggal: "26/11/2026 (30m)"
+  jenis_laporan: "Tahfiz - Ziyadah & Murojaah"
+  rincian_laporan: "QS. Al-Baqarah ayat 246-252 & Al-Baqarah ayat 142-163"
+  nilai: "B"
+  catatan_laporan: "-"
 ---
 
