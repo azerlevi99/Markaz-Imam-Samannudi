@@ -183,5 +183,12 @@ laporan:
   rincian_laporan: "QS. Yusuf ayat 31-52"
   nilai: "B"
   catatan_laporan: "(1) Takrir dan bayniyyah ra (أأرباب). (2) Hams ta dan kaf (فتأكل). (3) Idgham kamil pada (فما حصدتم)."
+
+- majlis: 26
+  tanggal: "01/12/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ujian"
+  rincian_laporan: "Juz 1-12"
+  nilai: "Mumtaz"
+  catatan_laporan: "Silakan bisa melanjutkan hafalannya. Waffaqakallah."
 ---
 

@@ -436,5 +436,26 @@ laporan:
   nilai: "B"
   catatan_laporan: "(1) Kasrah qaf kurang sempurna (بمواقِعِ). (2) Itmam waw, terutama jika sebelumnya mim (مافتكم ولا)."
 
+- majlis: 62
+  tanggal: "30/11/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. An-Nisa ayat 24-65 | Dari (ومن شروط الجمعة) sampai (في الأخيرة) | Dari (وانكشاف العورة) sampai (إن لم تلق حالا من غير حمل)"
+  nilai: "C"
+  catatan_laporan: "(1) Ithbaq tha (بالباطل). (2) Itmam dhammah (نُصليه)."
+
+- majlis: 63
+  tanggal: "01/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. An-Nisa ayat 66-105 | Dari (ويجب أن يخطب قائما) sampai (فرض كفاية) | Dari (ويبطلها سبق الإمام) sampai (بغير عذر)"
+  nilai: "B"
+  catatan_laporan: "-"
+
+- majlis: 64
+  tanggal: "02/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. An-Nisa ayat 106-147 | Dari (والعيدان والكسوفان) sampai (وثواب عظيم) & dari (ولا تصح الصلاة) sampai (وخنثى)"
+  nilai: "B"
+  catatan_laporan: "-"
+
 ---
 
