@@ -190,5 +190,12 @@ laporan:
   rincian_laporan: "Juz 1-12"
   nilai: "Mumtaz"
   catatan_laporan: "Silakan bisa melanjutkan hafalannya. Waffaqakallah."
+
+- majlis: 27
+  tanggal: "03/12/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Yusuf ayat 53-83"
+  nilai: "B"
+  catatan_laporan: "-"
 ---
 

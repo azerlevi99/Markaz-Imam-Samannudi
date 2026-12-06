@@ -113,5 +113,12 @@ laporan:
   rincian_laporan: "QS. Al-Baqarah ayat 246-252 & Al-Baqarah ayat 142-163"
   nilai: "B"
   catatan_laporan: "-"
+
+- majlis: 16
+  tanggal: "03/12/2026 (30m)"
+  jenis_laporan: "Tahfiz - Murojaah"
+  rincian_laporan: "QS. Al-Baqarah ayat 164-190"
+  nilai: "B"
+  catatan_laporan: "-"
 ---
 

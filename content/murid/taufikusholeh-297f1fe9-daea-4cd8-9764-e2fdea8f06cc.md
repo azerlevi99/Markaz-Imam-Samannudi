@@ -30,4 +30,11 @@ laporan:
   nilai: "B"
   catatan_laporan: "(1) Bayniyyah lam (العجل). (2) Tafkhim ra (خير). (3) Hamzah jangan ditashil (فأنزل)."
 
+- majlis: 4
+  tanggal: "03/12/2026 (30m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Al-Baqarah ayat 83-107"
+  nilai: "B"
+  catatan_laporan: "(1) Itmam fathah terutama sblum ya (الشيطان). (2) Rikhawah zay (ينزِّل). (3) Waw tdk ditebalkan (والله)."
+
 ---
