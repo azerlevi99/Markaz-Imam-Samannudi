@@ -197,5 +197,19 @@ laporan:
   rincian_laporan: "QS. Yusuf ayat 53-83"
   nilai: "B"
   catatan_laporan: "-"
+
+- majlis: 28
+  tanggal: "08/12/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Yusuf ayat 84-103"
+  nilai: "B"
+  catatan_laporan: "-"
+
+- majlis: 29
+  tanggal: "10/12/2026 (15m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Yusuf ayat 108 - Ar-Ra'd ayat 17"
+  nilai: "B"
+  catatan_laporan: "-"
 ---
 

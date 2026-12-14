@@ -457,5 +457,26 @@ laporan:
   nilai: "B"
   catatan_laporan: "-"
 
+- majlis: 65
+  tanggal: "03/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ujian"
+  rincian_laporan: "Juz 25-30 & 1-5"
+  nilai: "Jayyid Jiddan"
+  catatan_laporan: "Silakan mengulangi kembali juz 29. Waffaqakallah."
+
+- majlis: 66
+  tanggal: "10/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Mulk - Al-Haqqah | Dari (وأما الصوم) sampai (وتبييتها من الليل) | Dari (والجمعة فرض عين) sampai (كالمرض والمطر)"
+  nilai: "B"
+  catatan_laporan: "-"
+
+- majlis: 67
+  tanggal: "14/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Ma'arij - Al-Muzzammil | Dari (والإمساك) sampai (والاستقاء بالاختيار) | Dari (وأركانهما حمد الله) sampai (في الأخيرة)"
+  nilai: "B"
+  catatan_laporan: "-"
+
 ---
 

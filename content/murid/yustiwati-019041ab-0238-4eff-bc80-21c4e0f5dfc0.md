@@ -120,5 +120,12 @@ laporan:
   rincian_laporan: "QS. Al-Baqarah ayat 164-190"
   nilai: "B"
   catatan_laporan: "-"
+
+- majlis: 17
+  tanggal: "10/12/2026 (30m)"
+  jenis_laporan: "Tahfiz - Murojaah"
+  rincian_laporan: "QS. Al-Baqarah ayat 191-215"
+  nilai: "B"
+  catatan_laporan: "-"
 ---
 

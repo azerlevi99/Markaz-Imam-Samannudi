@@ -37,4 +37,11 @@ laporan:
   nilai: "B"
   catatan_laporan: "(1) Itmam fathah terutama sblum ya (الشيطان). (2) Rikhawah zay (ينزِّل). (3) Waw tdk ditebalkan (والله)."
 
+- majlis: 5
+  tanggal: "10/12/2026 (30m)"
+  jenis_laporan: "Tahfiz - Ziyadah"
+  rincian_laporan: "QS. Al-Baqarah ayat 108-141"
+  nilai: "B"
+  catatan_laporan: "(1) Rikhawah ghain (والمغرب). (2) Bayniyyah ra (والأرض)."
+
 ---
