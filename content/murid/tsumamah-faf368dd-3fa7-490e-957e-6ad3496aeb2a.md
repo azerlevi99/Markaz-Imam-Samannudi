@@ -478,5 +478,33 @@ laporan:
   nilai: "B"
   catatan_laporan: "-"
 
+- majlis: 68
+  tanggal: "15/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Murojaah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Muddatstsir - Al-Mursalat | Dari (ومن تمام الصوم) sampai (والنظر بشهوة) | Dari (ويجب أن يخطب قائما) sampai (وثواب عظيم)"
+  nilai: "B"
+  catatan_laporan: "-"
+
+- majlis: 69
+  tanggal: "16/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. An-Nisa ayat 148 - Al-Maidah ayat 9  |  Dari (ومن تمام الصوم) sampai (وعدم الاستكثار من الأكل) | Dari (وأما الصوم) sampai (وتبييتها من الليل)"
+  nilai: "B"
+  catatan_laporan: "-"
+
+- majlis: 70
+  tanggal: "17/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Maidah ayat 10-41 |  Dari (وينبغي الاستكثار) sampai (وبالله التوفيق) | Dari (والإمساك عن المفطرات) sampai (والاستقاءة بالاختيار)"
+  nilai: "B"
+  catatan_laporan: "(1) Jangan diqalqalahkan sukun 'ain (تعلم)."
+
+- majlis: 71
+  tanggal: "22/12/2026 (40m)"
+  jenis_laporan: "Tahfiz - Ziyadah | Ar-Risalah Al-Jami'ah (Hafalan & Syarh)"
+  rincian_laporan: "QS. Al-Maidah ayat 42-81 |  Dari (وأما الزكاة) sampai (سوى النعم السائمة) | Dari (ومن تمام الصوم) sampai (وعدم الاستكثار من الأكل)"
+  nilai: "B"
+  catatan_laporan: "(1) Jangan dinabr pada huruf lin (أولياء)."
+
 ---
 

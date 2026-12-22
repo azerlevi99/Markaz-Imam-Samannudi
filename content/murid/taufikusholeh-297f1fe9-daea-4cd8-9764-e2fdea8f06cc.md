@@ -44,4 +44,11 @@ laporan:
   nilai: "B"
   catatan_laporan: "(1) Rikhawah ghain (والمغرب). (2) Bayniyyah ra (والأرض)."
 
+- majlis: 6
+  tanggal: "17/12/2026 (30m)"
+  jenis_laporan: "Tahfiz - Ujian"
+  rincian_laporan: "Juz 1"
+  nilai: "Mumtaz"
+  catatan_laporan: "Pertahankan hafalannya, waffaqakallah."
+
 ---
